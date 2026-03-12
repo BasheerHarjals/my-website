@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>22 Ramadan</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1e1e1e, #ffffff);
+            font-family: Arial;
+        }
+        
+        .container {
+            text-align: center;
+        }
+        
+        img {
+            width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.6);
+        }
+        
+        h1 {
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>تم تعبئة الكرش بنجاح</h1>
+        <img src="jerry.jpg" alt="image">
+    </div>
+
+</body>
+
+</html>
